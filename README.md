@@ -57,6 +57,7 @@
 
 - [Create Guten Block](https://github.com/ahmadawais/create-guten-block) - A zero-configuration developer toolkit for building Gutenberg block plugins
 - [WP-CLI Command](https://developer.wordpress.org/cli/commands/scaffold/block/)
+- [wp-typia](https://github.com/imjlk/wp-typia) - Scaffold WordPress blocks in TypeScript and generate deprecations, migration rules, and tests when attributes change
 
 ### Tutorials
 
